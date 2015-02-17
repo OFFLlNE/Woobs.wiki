@@ -1,0 +1,11 @@
+
+# Teema:
+**Counter-Strike: Global Offensive stat tracking, analysis and comparison**
+
+### Rühma liikmed:
+* Johannes Horm
+* Lauri Välja
+* Keili Pedel
+
+### Etapid:
+[Etapp 1 (Prototüüp)](https://github.com/OFFLlNE/Woobs/blob/master/Prototype/prototype.pdf)

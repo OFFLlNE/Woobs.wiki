@@ -1,6 +1,6 @@
 # Info
-Tehnoloogiad: 
-Kasutatav tarkvara: 
+ Tehnoloogiad: 
+ Kasutatav tarkvara: 
 
 # Meeskond
 * Johannes Horm: disainer/arendaja

@@ -6,10 +6,11 @@
 * Johannes Horm: disainer/arendaja
 * Keili Pedel: disainer/arendaja
 * Lauri Välja: disainer/arendaja
+
 Otsustasime, et eksperimenteerime ilma juhita. 
 Meeskond hakkab kogunema igal reedel(või neljapäeval). Ajaliselt üritame kõik panustada sama palju. 
 
-# Etapid
+# Etapid (NB! REEDEL !!!)
 * Etapp 1 	 
 * Etapp 2 
 * Etapp 3 	 
@@ -17,4 +18,3 @@ Meeskond hakkab kogunema igal reedel(või neljapäeval). Ajaliselt üritame kõi
 * Etapp 5 	 
 * Etapp 6 	 
 * Etapp 7 
-NB! REEDEL !!!

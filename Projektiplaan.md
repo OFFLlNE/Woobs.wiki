@@ -1,6 +1,20 @@
-# Info
- Tehnoloogiad: 
- Kasutatav tarkvara: 
+# Tehnoloogiad
+
+Kasutatav tarkvara: 
+* Microsoft Azure
+* Sublime Text 2&3
+* SourceTree
+* MySQL
+* Ubuntu 12.04
+* Apache
+* Git
+
+Kasutatavad keeled:
+* PHP
+* JavaScript
+* CSS + Bootstrap
+* HTML
+* SQL
 
 # Meeskond
 * Johannes Horm: disainer/arendaja
@@ -10,31 +24,24 @@
 Otsustasime, et eksperimenteerime ilma juhita. 
 Meeskond hakkab kogunema igal reedel(või neljapäeval). Ajaliselt üritame kõik panustada sama palju. 
 
-# Etapid (NB! REEDEL !!!)
-* Etapp 1 	 
-* Etapp 2 
-* Etapp 3 	 
-* Etapp 4 	 
-* Etapp 5 	 
-* Etapp 6 	 
-* Etapp 7 
-
+# Etapid
 
 Tehnilised võtted:
-* Andmete salvestamine andmebaasi
-* Andmebaasi andmete esitamine (sh. JOIN lause)
-* Agregeeritud andmete esitamine
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)
-* Andmete surumine (st. data push)
+* [Andmete salvestamine andmebaasi](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) **(2. etapp)**
+* [Andmebaasi andmete esitamine (sh. JOIN lause)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) **(3. etapp)**
+* [Agregeeritud andmete esitamine](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) **(3. etapp)**
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: [JavaScript: The Good Parts](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742) - võimalik laenutada ka kooli raamatukogust) **(4. etapp)**
+* [Andmete surumine](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine) (st. data push) **(4. etapp)**
 
 Funktsionaalne käideldavus:
-* Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...)
-* AJAX kasutamine
-* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+* [Autentimine](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) **(3. etapp)**
+* [AJAX kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) **(4. etapp)**
+* [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline) **(3. etapp)**
+* [Päringute arvu ja mahu piiramine](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) **(4. etapp)**
 
 Funktsionaalne terviklus:
-* AJAX viited (bookmarks)
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-* Funktsionaalne konfidentsiaalsus:
-* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+* [AJAX viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (bookmarks) **(3. etapp)**
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) **(3. etapp)**
+
+Funktsionaalne konfidentsiaalsus:
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **(3. etapp)**

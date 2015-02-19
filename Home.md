@@ -8,4 +8,5 @@
 * Keili Pedel
 
 ### Etapid:
-[Etapp 1 (Prototüüp)](https://github.com/OFFLlNE/Woobs/blob/master/Prototype/prototype.pdf)
+* [Etapp 1 (Prototüüp)](https://github.com/OFFLlNE/Woobs/blob/master/Prototype/prototype.pdf)
+* [Etapp 2 (Projektiplaan)](https://github.com/OFFLlNE/Woobs/wiki/Projektiplaan)

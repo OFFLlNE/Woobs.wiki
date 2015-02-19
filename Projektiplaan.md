@@ -24,7 +24,7 @@ Kasutatavad keeled:
 Otsustasime, et eksperimenteerime ilma juhita. 
 Meeskond hakkab kogunema igal reedel(või neljapäeval). Ajaliselt üritame kõik panustada sama palju. 
 
-# Etapid
+# [Etapid](https://github.com/OFFLlNE/Woobs/wiki/Etapid)
 
 Tehnilised võtted:
 * [Andmete salvestamine andmebaasi](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) **(2. etapp)**

@@ -10,11 +10,11 @@ Kasutatav tarkvara:
 * Git
 
 Kasutatavad keeled:
-* PHP
-* JavaScript
-* CSS + Bootstrap
-* HTML
-* SQL
+* [PHP](http://en.wikipedia.org/wiki/PHP)
+* [JavaScript](http://en.wikipedia.org/wiki/JavaScript)
+* [CSS](http://en.wikipedia.org/wiki/Cascading_Style_Sheets) + [Bootstrap](http://en.wikipedia.org/wiki/Bootstrap_(front-end_framework))
+* [HTML](http://en.wikipedia.org/wiki/HTML)
+* [SQL](http://en.wikipedia.org/wiki/SQL)
 
 # Meeskond
 * Johannes Horm: disainer/arendaja

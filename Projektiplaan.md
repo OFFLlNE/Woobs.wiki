@@ -21,8 +21,8 @@ Kasutatavad keeled:
 * Keili Pedel: disainer/arendaja
 * Lauri Välja: disainer/arendaja
 
-Otsustasime, et eksperimenteerime ilma juhita. 
-Meeskond hakkab kogunema igal reedel(või neljapäeval). Ajaliselt üritame kõik panustada sama palju. 
+Otsustasime, et eksperimenteerime [ilma juhita](http://ih2.redbubble.net/image.11971271.6074/sticker,375x360.png). 
+Meeskond hakkab kogunema igal [reedel](http://et.wikipedia.org/wiki/Reede)(või [neljapäeval](http://et.wikipedia.org/wiki/Neljap%C3%A4ev)). Ajaliselt üritame kõik panustada sama palju. 
 
 # [Etapid](https://github.com/OFFLlNE/Woobs/wiki/Etapid)
 

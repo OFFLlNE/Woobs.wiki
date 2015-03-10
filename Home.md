@@ -9,4 +9,4 @@
 
 ### Etapid:
 * Etapp 1 [(Prototüüp)](https://github.com/OFFLlNE/Woobs/blob/master/Prototype/prototype.pdf)
-* Etapp 2 [(Projektiplaan,](https://github.com/OFFLlNE/Woobs/wiki/Projektiplaan)[ Testkeskkond)](http://csgorankings.cloudapp.net/)
+* Etapp 2 [(Projektiplaan,](https://github.com/OFFLlNE/Woobs/wiki/Projektiplaan)[ Testkeskkond)](http://csgorankings.azurewebsites.net/)

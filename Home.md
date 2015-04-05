@@ -10,4 +10,5 @@
 ### Etapid:
 * Etapp 1 [(Prototüüp)](https://github.com/OFFLlNE/Woobs/blob/master/Prototype/prototype.pdf)
 * Etapp 2 [(Projektiplaan,](https://github.com/OFFLlNE/Woobs/wiki/Projektiplaan)[ Testkeskkond)](http://csgorankings.azurewebsites.net/)
-* Etapp 3 (Autentimine, Meldimine, Andmete salvestamine ja esitamine andmebaasist, Agregeeritud andmete esitamine, Autoriseerimine)
+* Etapp 3 (Autentimine, Meldimine, Andmete salvestamine ja esitamine andmebaasist,)
+* Etapp 4 (Meldimine, Agregeeritud andmete esitamine, AJAX kasutamine, javascriptiga lehe muutmine Autoriseerimine(ainult meldinutele kättesaadav inf), veebirakenduste optimiseerimine,)

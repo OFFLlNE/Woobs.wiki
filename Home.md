@@ -12,3 +12,4 @@
 * Etapp 2 [(Projektiplaan,](https://github.com/OFFLlNE/Woobs/wiki/Projektiplaan)[ Testkeskkond)](http://csgorankings.azurewebsites.net/)
 * Etapp 3 (Autentimine, Meldimine, Andmete salvestamine ja esitamine andmebaasist,)
 * Etapp 4 (Meldimine, Agregeeritud andmete esitamine, AJAX kasutamine, javascriptiga lehe muutmine Autoriseerimine(ainult meldinutele kättesaadav inf))
+* Etapp 5 (Jõudlustest, Päringute optimiseerimine, võrguühenduseta kasutatav osa)

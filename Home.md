@@ -14,3 +14,4 @@
 * Etapp 4 (Meldimine, Agregeeritud andmete esitamine, AJAX kasutamine, javascriptiga lehe muutmine Autoriseerimine(ainult meldinutele kättesaadav inf))
 * Etapp 5 (Jõudlustest, Päringute optimiseerimine, võrguühenduseta kasutatav osa)
 * Etapp 6 (Automaattestid)
+* Etapp 7 (data push, ajax bookmarks)
